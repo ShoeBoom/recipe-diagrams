@@ -1,0 +1,21 @@
+{
+  "name": "@recipe-diagrams/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@astrojs/cloudflare": "^14.3.3",
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@modelcontextprotocol/ext-apps": "^2.0.3",
+    "@modelcontextprotocol/server": "^2.3.1",
+    "@recipe-diagrams/recipe": "workspace:*",
+    "@recipe-diagrams/ui": "workspace:*",
+    "astro": "^7.3.5",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "wrangler": "^4.147.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@recipe-diagrams/recipe",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@recipe-diagrams/expression": "workspace:*",
+    "zod": "^4.6.5"
+  }
+}

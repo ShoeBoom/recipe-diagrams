@@ -1,0 +1,26 @@
+{
+  "name": "recipes.shoeboom.dev",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp run @recipe-diagrams/worker#dev",
+    "build": "vp run @recipe-diagrams/worker#build",
+    "check": "vp run @recipe-diagrams/ui#build && tsc && vp check",
+    "deploy": "vp run @recipe-diagrams/worker#deploy",
+    "preview": "vp run @recipe-diagrams/worker#preview",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.9.1",
+      "onFail": "download"
+    }
+  }
+}

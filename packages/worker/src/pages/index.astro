@@ -1,0 +1,56 @@
+---
+// The landing page: how to connect the MCP server. Prerendered at build time.
+const mcpUrl = "https://recipes.shoeboom.dev/mcp";
+const sourceUrl = "https://github.com/ShoeBoom/recipe-diagrams";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>recipes.shoeboom.dev</title>
+    <style>
+      body {
+        max-width: 40rem;
+        margin: 4rem auto;
+        padding: 0 1rem;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      code, pre {
+        font-family: ui-monospace, monospace;
+      }
+      pre {
+        padding: 0.75rem;
+        overflow-x: auto;
+        background: #f4f4f4;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>recipes.shoeboom.dev</h1>
+    <p>
+      An MCP server that shows recipes as <a href="https://www.cookingforengineers.com/"
+        >Cooking for Engineers</a
+      >-style diagrams, right in your chat, with live controls for servings and other amounts.
+    </p>
+
+    <h2>Connect</h2>
+    <p>Add this URL as a remote MCP server in any client that supports MCP Apps:</p>
+    <pre>{mcpUrl}</pre>
+    <ul>
+      <li><strong>Claude:</strong> Settings → Connectors → Add custom connector.</li>
+      <li><strong>Claude Code:</strong> <code>claude mcp add --transport http recipe-diagrams {mcpUrl}</code></li>
+    </ul>
+
+    <h2>Use</h2>
+    <p>Ask for a recipe diagram, for example: “Show me a recipe diagram for pizza dough.”</p>
+
+    <p>
+      Based on <a
+        href="https://github.com/dmmulroy/.dotfiles/tree/main/home/.agents/skills/recipe-diagrams"
+        >dmmulroy's recipe-diagrams skill</a
+      >. Source on <a href={sourceUrl}>GitHub</a>.
+    </p>
+  </body>
+</html>
